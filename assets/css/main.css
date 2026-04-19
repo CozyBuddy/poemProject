@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 토큰 (default: minimal light) */
+:root {
+  --bg: #fafaf7;
+  --surface: #ffffff;
+  --border: #e5e5df;
+  --fg: #111111;
+  --muted: #6b6b63;
+  --accent: #1a1a1a;
+}
+
+[data-palette='dark'] {
+  --bg: #0e0e0c;
+  --surface: #17171a;
+  --border: #26262b;
+  --fg: #f4f4ee;
+  --muted: #9a9a92;
+  --accent: #f4f4ee;
+}
+
+[data-palette='sepia'] {
+  --bg: #f3ead6;
+  --surface: #faf2de;
+  --border: #d8cdb3;
+  --fg: #2a2418;
+  --muted: #6e624a;
+  --accent: #2a2418;
+}
+
+html, body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: 'Space Grotesk', 'Noto Sans KR', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); border-radius: 4px; }
+
+.num-display { font-variant-numeric: tabular-nums; font-feature-settings: 'tnum'; }
